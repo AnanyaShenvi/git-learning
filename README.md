@@ -8,4 +8,4 @@ I am learning Git and GitHub
 - improve coding skills
 
 ## Status
-Day 2: Repository created
+Day 4:First Commit and Push
